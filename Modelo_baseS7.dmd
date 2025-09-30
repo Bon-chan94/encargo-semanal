@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Modelo_baseS7" id="081A8B0E-66FC-C93E-CD9F-7179B526B2E5" version="3.5">
+<createdBy>aerfi</createdBy>
+<createdTime>2025-09-29 23:04:22 UTC</createdTime>
+<ownerDesignName>Modelo_baseS7</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>081A8B0E-66FC-C93E-CD9F-7179B526B2E5</designId>
+</OSDM_Design>
